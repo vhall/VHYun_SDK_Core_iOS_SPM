@@ -10,8 +10,7 @@ let package = Package(
         .library(
             name: "VHCore",
             targets: [
-                "VHCoreWrapper",
-                "VHCore"
+                "VHCoreWrapper"
             ]
         )
     ],
@@ -24,7 +23,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHCore",
-            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.10/VHCore.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.11/VHCore.xcframework.zip",
             checksum: "408aecc5bd953eccc3eee51a4b3715f65600bf9670dde2e3d9693a25f45dacfd"
         ),
         .target(
