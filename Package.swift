@@ -2,17 +2,17 @@
 import PackageDescription
 
 let package = Package(
-    name: "VHCoreSPM",
+    name: "VHCore_SPM",
     platforms: [
         .iOS(.v12)
     ],
     products: [
-        .library(name: "VHCoreSPM",targets: ["VHCore","ImSDK_Plus"])
+        .library(name: "VHCore_SPM",targets: ["VHCore","ImSDK_Plus"])
     ],
     targets: [
         .binaryTarget(
             name: "VHCore",
-            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.20/VHCore.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.21/VHCore.xcframework.zip",
             checksum: "a5b8d53736637947db1138fb02ab3ae8d03b170fa16b4081918ff42e5eb609f1"
         ),
         .binaryTarget(
