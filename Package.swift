@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHCore",
-            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.18/VHCore.xcframework.zip",
-            checksum: "408aecc5bd953eccc3eee51a4b3715f65600bf9670dde2e3d9693a25f45dacfd"
+            url: "https://github.com/vhall/VHYun_SDK_Core_iOS_SPM/releases/download/2.5.20/VHCore.xcframework.zip",
+            checksum: "a5b8d53736637947db1138fb02ab3ae8d03b170fa16b4081918ff42e5eb609f1"
         ),
         .binaryTarget(
             name: "ImSDK_Plus",
